@@ -3,7 +3,7 @@
 Use `catalog.json` to control which coffees appear on the website.
 
 - Set `"active": true` to show a bean on the homepage and the beans page.
-- Set `"active": false` to keep the bean files but hide it from visitors.
+- Set `"active": false` to hide a bean from navigation only; its file URLs remain public.
 - Add new beans by adding a new object with `code`, `name`, `image`, `detail`, and `active`.
 
 Example:
@@ -17,6 +17,18 @@ Example:
   "active": true
 }
 ```
+
+## Retiring Depleted Beans
+
+After user approval, verify a dated local archive outside the published repository
+containing the description, information image, catalog metadata, and fixed template.
+Remove the retired bean's catalog entry, description, and information image from
+the publishing source, and update catalog cache versions on consuming pages.
+Check references and verify removed asset URLs return 404 after deployment.
+Preserve historical roasted-product photos and Facebook posts unless separately requested.
+Comments or `active: false` alone do not implement this retirement policy.
+When restocking, verify the actual bean and lot data before an approved restoration.
+Public Git history and previously downloaded copies are separate from website removal.
 
 ## Miru Coffee Customer Copy Rules
 
