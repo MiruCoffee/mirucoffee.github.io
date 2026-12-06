@@ -35,13 +35,6 @@
     "active": false
   },
   {
-    "code": "C1007",
-    "name": "Guatemala Antigua Jauja, Washed",
-    "image": "IMG/Bean/C1007.png",
-    "detail": "beans/C1007.txt",
-    "active": true
-  },
-  {
     "code": "C1008",
     "name": "Costa Rica Tarrazú San Diego Jaguar Honey",
     "image": "IMG/Bean/C1008.png",
